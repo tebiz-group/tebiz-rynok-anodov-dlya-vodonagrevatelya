@@ -1,6 +1,6 @@
 # Аноды для водонагревателя — Tebiz Group
 
-> Аноды для водонагревателя: паспорт рынка, тренды, состав исследования и сигналы. Версия 2026.2.
+> Аноды для водонагревателя: паспорт рынка, тренды, состав исследования и сигналы. Версия 2027.2.
 > Страница рынка: https://tebiz.ru/mi/rynok-anodov-dlya-vodonagrevatelya-v-rossii
 
 ## Паспорт рынка
@@ -8,10 +8,7 @@
 - Стадия рынка: Стабильный
 - Тренд импорта: растёт
 - Прогноз: Стабильный прогноз
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 107 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 
 ## Тренды рынка
 
@@ -25,6 +22,23 @@
 - Анализ импорта
 - Анализ экспорта
 - Прогноз рынка анодов для водонагревателя в России
+
+## Соседние рынки
+
+- Водонагреватели — https://tebiz.ru/mi/rynok-vodonagrevatelej-v-rossii
+- Бойлеры косвенного нагрева — https://tebiz.ru/mi/rynok-bojlerov-kosvennogo-nagreva-v-rossii
+- Водонагреватели косвенного нагрева — https://tebiz.ru/mi/rynok-vodonagrevatelej-kosvennogo-nagreva-v-rossii
+- Газовые водонагреватели — https://tebiz.ru/mi/rynok-gazovykh-vodonagrevatelej-v-rossii
+- Электрические водонагреватели — https://tebiz.ru/mi/rynok-elektricheskikh-vodonagrevatelej-v-rossii
+- Проточные водонагреватели — https://tebiz.ru/mi/rynok-protochnykh-vodonagrevatelej-v-rossii
+- Проточные электроводонагреватели — https://tebiz.ru/mi/rynok-protochnykh-elektrovodonagrevatelej-v-rossii
+- Аноды для бойлеров — https://tebiz.ru/mi/rynok-anodov-dlya-bojlerov-v-rossii
+
+## Справочные материалы
+
+- Глоссарий терминов анализа рынка — https://github.com/tebiz-group/tebiz-glossarij-rynkov
+- Методика расчёта ёмкости рынка — https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti
+- Каталог рынков Tebiz — https://tebiz.ru/mi/
 
 ## Файлы
 
